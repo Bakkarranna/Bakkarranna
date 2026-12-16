@@ -5,12 +5,12 @@
 <line class="rule" x1="16" y1="30" x2="844" y2="30" stroke-width="1"/>
 <g class="kpi" style="animation-delay:0.10s">
 <text x="16.0" y="52" font-size="10" class="dim">contributions</text>
-<text x="16.0" y="74" font-size="21" class="fg" font-weight="bold">522</text>
+<text x="16.0" y="74" font-size="21" class="fg" font-weight="bold">523</text>
 <text x="16.0" y="90" font-size="10" class="dim">last 12 months</text>
 </g>
 <g class="kpi" style="animation-delay:0.17s">
 <text x="154.0" y="52" font-size="10" class="dim">active days</text>
-<text x="154.0" y="74" font-size="21" class="fg" font-weight="bold">84</text>
+<text x="154.0" y="74" font-size="21" class="fg" font-weight="bold">85</text>
 <text x="154.0" y="90" font-size="10" class="dim">23% of the year</text>
 </g>
 <line class="rule" x1="146.0" y1="44" x2="146.0" y2="92" stroke-width="1"/>
@@ -113,8 +113,8 @@
 </g>
 <g class="bar" style="animation-delay:0.73s">
 <rect x="792.2" y="211.0" width="40" height="3" rx="1" class="track"/>
-<rect x="792.2" y="209.0" width="40" height="5" rx="2" class="b0"/>
-<text x="812.2" y="204.0" font-size="10" class="dim" text-anchor="middle">15</text>
+<rect x="792.2" y="208.0" width="40" height="6" rx="2" class="b0"/>
+<text x="812.2" y="203.0" font-size="10" class="dim" text-anchor="middle">16</text>
 <text x="812.2" y="228.0" font-size="10" class="dim" text-anchor="middle">Dec</text>
 </g>
 </svg>
