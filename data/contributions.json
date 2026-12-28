@@ -1,8 +1,8 @@
 {
  "username": "Bakkarranna",
- "generated_at": "2026-12-27T13:13:53+00:00",
+ "generated_at": "2026-12-28T16:36:04+00:00",
  "first_day": "2025-12-28",
- "last_day": "2026-12-27",
+ "last_day": "2026-12-28",
  "days": [
   {
    "date": "2025-12-28",
@@ -2554,16 +2554,23 @@
   },
   {
    "date": "2026-12-27",
+   "level": 1,
+   "count": 1,
+   "weekday": 0,
+   "week": 52
+  },
+  {
+   "date": "2026-12-28",
    "level": 0,
    "count": 0,
-   "weekday": 0,
+   "weekday": 1,
    "week": 52
   }
  ],
  "stats": {
-  "total_last_year": 542,
-  "counted_total": 533,
-  "active_days": 94,
+  "total_last_year": 534,
+  "counted_total": 534,
+  "active_days": 95,
   "current_streak": 0,
   "longest_streak": 32,
   "best_day": {
@@ -2621,7 +2628,7 @@
    },
    {
     "month": "2026-12",
-    "total": 35
+    "total": 36
    }
   ]
  }
